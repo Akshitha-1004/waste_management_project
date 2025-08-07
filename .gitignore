@@ -5,7 +5,4 @@ myenv/
 __pycache__/
 *.log
 *.pyc
-.DS_Store
-.env
-myenv/
-myenv/
+*.zip
